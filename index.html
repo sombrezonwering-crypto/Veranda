@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-GuC3W4Yt7EUPjmMcHWXY25vfRujeS1ZsMGxl0/O5fBc='; style-src 'sha256-n6R2tMQEEJY6velRmG4cgtkgXMe6TuveL1lKup03ykw='; connect-src https://formspree.io; img-src 'self' data:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-gAfoNSG61NFoM2G5Vl6U6rN/bvmwb4juXySdaAwWmyw='; style-src 'sha256-n6R2tMQEEJY6velRmG4cgtkgXMe6TuveL1lKup03ykw='; connect-src https://formspree.io; img-src 'self' data:; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
 <title>Veranda prijsindicatie | Sombre Zonwering</title>
@@ -118,7 +118,7 @@ footer{max-width:1000px;margin:auto;padding:6px 18px 30px;color:var(--g);font-si
 <label for="opm">Opmerkingen of wensen</label>
 <textarea id="opm" rows="3" maxlength="800"></textarea>
 <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" tabindex="-1" autocomplete="off"></div>
-<label class="chk"><input id="ok" type="checkbox"> <span>Ik ga ermee akkoord dat Sombre Zonwering mijn gegevens gebruikt om mij te benaderen over deze aanvraag. Zie ons <a href="https://sombre-zonwering.nl/privacy-policy" target="_blank" rel="noopener noreferrer">privacybeleid</a>.</span></label>
+<label class="chk"><input id="ok" type="checkbox"> <span>Ik ga ermee akkoord dat Sombre Zonwering mijn gegevens gebruikt om mij te benaderen over deze aanvraag. Zie ons <a href="https://sombre-zonwering.nl/privacy-beleid" target="_blank" rel="noopener noreferrer">privacybeleid</a>.</span></label>
 <button type="submit" class="btn" id="send">Vraag vrijblijvend een offerte aan</button>
 <div id="msg" role="status" aria-live="polite"></div>
 </div>
@@ -392,6 +392,8 @@ function setDak(){
 
 function init(){
  var s=$("sys");SYS.forEach(function(x){s.appendChild(el("option",{value:x[0]},x[1]+" ("+x[2]+")"))});
+ try{var mp=(new URLSearchParams(location.search).get("model")||"").toLowerCase().replace(/[^a-z]/g,"");
+ SYS.forEach(function(x){if(x[0].toLowerCase().replace(/[^a-z]/g,"")===mp)s.value=x[0]})}catch(e){}
  opt($("kleur"),KLEUREN);opt($("adoek"),DOEKEN);
  opt($("sens"),["Geen","Somfy Ondeis (regen)","Somfy Eolis (wind)","Somfy Soliris (zon/wind)"]);
  setDak();
@@ -445,3 +447,4 @@ init();
 /*ENDSCRIPT*/</script>
 </body>
 </html>
+
