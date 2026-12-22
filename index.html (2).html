@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZdlqAqtU586l7XyUEhlQ+ddsDA/TdhdeZXoXIneBGow='; style-src 'sha256-7AVl0HqQ2hU5xEYkKKZUoYnmTJ8IJB5avl3Z7a6kNVg='; connect-src https://formspree.io; img-src 'self' data:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Rolluiken en screens samenstellen | Sombre Zonwering</title>
+<meta name="description" content="Stel jouw rolluiken of screens samen: kies model, maten en kleuren en vraag vrijblijvend een offerte aan bij Sombre Zonwering.">
+<style>
+:root{--o:#ff8000;--od:#e06f00;--t:#1d2733;--g:#5b6672;--l:#eef1f4;--b:#d9dee4;--r:#c0392b;--ok:#1e8e3e}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--t);background:#f6f7f9;line-height:1.45}
+header{background:var(--o);color:#fff;padding:14px 18px}
+header .in{max-width:1000px;margin:auto;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+header b{font-size:20px}
+header a{color:#fff;font-size:14px}
+main{max-width:1000px;margin:auto;padding:18px;display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:900px){main{grid-template-columns:1.5fr 1fr;align-items:start}.side{position:sticky;top:14px}}
+.card{background:#fff;border:1px solid var(--b);border-radius:12px;padding:18px;margin-bottom:16px}
+h1{font-size:24px;margin:0 0 6px}
+h2{font-size:17px;margin:0 0 12px;color:var(--od)}
+p.lead{margin:0;color:var(--g)}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+input,select,textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--b);border-radius:8px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--o);border-color:var(--o)}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>div{flex:1;min-width:130px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;margin:8px 0}.chk input{width:auto;margin-top:3px}
+button{font:inherit;cursor:pointer;border-radius:8px;border:0;padding:11px 16px}
+.btn{background:var(--o);color:#fff;font-weight:700;width:100%}.btn:hover{background:var(--od)}.btn:disabled{background:#bbb;cursor:not-allowed}
+.btn2{background:var(--l);color:var(--t)}
+.rm{background:#fdecea;color:var(--r);padding:6px 10px;float:right}
+.win{border:1px solid var(--b);border-radius:10px;padding:14px;margin:12px 0;background:#fafbfc}
+.win h3{margin:0 0 4px;font-size:15px}
+.sum .it{padding:8px 0;border-bottom:1px solid var(--l);font-size:14px}
+.sum .it b{display:block}
+.sum .it span{color:var(--g);display:block}
+.small{font-size:12px;color:var(--g)}
+.warn{background:#fff4e5;border:1px solid #ffc98a;border-radius:8px;padding:10px;font-size:13px;margin-top:10px}
+.warn ul{margin:6px 0 0 18px;padding:0}
+.okmsg{background:#e8f6ec;border:1px solid #9dd5ac;border-radius:8px;padding:12px;margin-top:12px}
+.errmsg{background:#fdecea;border:1px solid #f1a9a0;border-radius:8px;padding:12px;margin-top:12px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.hide{display:none}.mt{margin-top:16px}.row>div.wide{flex:3 1 300px}
+footer{max-width:1000px;margin:auto;padding:6px 18px 30px;color:var(--g);font-size:12px}
+</style>
+</head>
+<body>
+<header><div class="in"><b>Sombre Zonwering</b><a href="https://sombre-zonwering.nl/" rel="noopener">Terug naar de website</a></div></header>
+<main>
+<div>
+<div class="card">
+<h1>Stel jouw rolluiken of screens samen</h1>
+<p class="lead">Kies per raam het model, vul de maten in en geef je voorkeuren door. Je krijgt van ons een vrijblijvende offerte op maat. Daarvoor komen wij bij jou thuis meten.</p>
+</div>
+
+<form id="cfg" autocomplete="off" novalidate>
+<div id="wins"></div>
+<button type="button" class="btn btn2" id="addWin">+ Nog een raam toevoegen</button>
+
+<div class="card mt">
+<h2>Montage</h2>
+<label for="mont">Wil je dat wij de montage verzorgen?</label>
+<select id="mont"><option>Ja, graag inclusief montage</option><option>Nee, alleen leveren</option><option>Weet ik nog niet</option></select>
+<label for="opm">Opmerkingen of wensen</label>
+<textarea id="opm" rows="3" maxlength="800" placeholder="Bijvoorbeeld: afwijkende kleur, bijzondere ramen, verdieping"></textarea>
+</div>
+
+<div class="card">
+<h2>Jouw gegevens</h2>
+<div class="row"><div><label for="naam">Naam *</label><input id="naam" maxlength="80" autocomplete="name"></div><div><label for="email">E-mail *</label><input id="email" type="email" maxlength="120" autocomplete="email"></div></div>
+<div class="row"><div><label for="tel">Telefoon</label><input id="tel" type="tel" maxlength="30" autocomplete="tel"></div><div><label for="pc">Postcode</label><input id="pc" maxlength="8" autocomplete="postal-code"></div><div><label for="hn">Huisnr.</label><input id="hn" maxlength="10"></div></div>
+<label class="chk"><input type="checkbox" id="ok"><span>Ik ga ermee akkoord dat Sombre Zonwering mijn gegevens gebruikt om contact met mij op te nemen over deze aanvraag.</span></label>
+<div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" tabindex="-1" autocomplete="off"></div>
+<button type="submit" class="btn" id="send">Vraag vrijblijvend een offerte aan</button>
+<div id="msg" aria-live="polite"></div>
+</div>
+</form>
+</div>
+
+<div class="side">
+<div class="card sum">
+<h2>Jouw samenstelling</h2>
+<div id="sum"></div>
+<div id="warn"></div>
+<p class="small">Er staat bewust geen prijs bij. Na je aanvraag nemen wij contact op, meten wij alles zorgvuldig in en ontvang je een offerte op maat.</p>
+</div>
+</div>
+</main>
+<footer>Sombre Zonwering, Markerkant 10-68, 1316 AJ Almere &middot; info@sombre-zonwering.nl</footer>
+<script>
+(function(){
+"use strict";
+var FORM_ENDPOINT="https://formspree.io/f/xkjbqeen";
+function $(i){return document.getElementById(i)}
+function el(t,a,x){var e=document.createElement(t);if(a)for(var k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e}
+function clean(v,n){return String(v||"").replace(/[\u0000-\u001f\u007f]/g," ").replace(/\s+/g," ").trim().slice(0,n)}
+var MODELS=[
+{id:"rs38solar",n:"Heroal RS 38 Solar + (rolluik, zonne-energie)",t:"rolluik",solar:true,bmin:620,bmax:3700,hmin:400,hmax:3700,m2:8},
+{id:"rs38",n:"Heroal RS 38 + (rolluik, netstroom)",t:"rolluik",solar:false,bmin:620,bmax:3700,hmin:400,hmax:3800,m2:8},
+{id:"rs55sl",n:"Heroal RS 55 SL (extra zwaar rolluik)",t:"rolluik",solar:false,bmin:800,bmax:5000,hmin:600,hmax:4000,m2:12},
+{id:"zipsolar",n:"Heroal ZIP Screen Solar + (zonne-energie)",t:"screen",solar:true,bmin:800,bmax:5000,hmin:400,hmax:5000,m2:15},
+{id:"zip",n:"Heroal ZIP Screen + (netstroom)",t:"screen",solar:false,bmin:800,bmax:5000,hmin:400,hmax:5000,m2:15},
+{id:"doppio",n:"Lewens Ritsscreen Doppio (zonwering en hor in één)",t:"doppio",solar:false,bmin:500,bmax:4000,hmin:500,hmax:2500,m2:10}];
+var RUIMTES=["Woonkamer","Keuken","Eetkamer","Slaapkamer","Kinderkamer","Studeerkamer","Badkamer","Serre of veranda","Overig"];
+var KLEUREN=["RAL 9016 (zuiver wit)","RAL 9001 (crèmewit)","RAL 7038 (grijs)","RAL 7016 (antraciet)","RAL 9005 (gitzwart)","RAL 7021 (zwartgrijs)","RAL 9010 (wit)","RAL 6009 (groen)","RAL 5011 (blauw)","RAL 7039 (kwartsgrijs)","Andere RAL-kleur (zie opmerkingen)"];
+var KLEUREN_ZIP=["RAL 9016 (verkeerswit)","RAL 9010 (zuiverwit)","RAL 9001 (crèmewit)","RAL 7016 (antraciet)","RAL 7021 (zwartgrijs)","RAL 9006 (naturel)","RAL 9007 (grijs aluminium)","DB 703 (iron glimmer)","Andere RAL-kleur (zie opmerkingen)"];
+var DOEK3=["101101 - White","108101 - Grey White","108108 - Grey","108111 - Grey Dark Blue","108112 - Grey Sand","108118 - Grey Black","108126 - Grey Caramel","108167 - Pacific","111111 - Dark Blue","112101 - Sand White","112103 - Sand Yellow","112112 - Sand","112113 - Sand Bronze","113105 - Bronze Tangerine","113108 - Bronze Grey","113113 - Bronze","113115 - Bronze Lime","116101 - Linen White","116108 - Linen Grey","116116 - Linen","116122 - Linen Lichen","117101 - Pearl White","117108 - Pearl Grey","117116 - Pearl Linen","117117 - Pearl","118112 - Black Sand","118113 - Black Bronze","118116 - Black Linen","118118 - Antraciet","118181 - Jamaica","118316 - Gravel"];
+var DOEK1=["108101 - Grey White","108108 - Grey","108112 - Grey Sand","108118 - Grey Black","117101 - Pearl White","117108 - Pearl Grey","117117 - Pearl","118108 - Black Grey","118112 - Black Sand","118118 - Black"];
+var DOEK5=["030030 - Diepzwart"];
+var wins=0;
+function opt(s,list,def){list.forEach(function(x){s.appendChild(el("option",{value:x},x))});if(def)s.value=def}
+function field(parent,id,label,node){var d=el("div");d.appendChild(el("label",{"for":id},label));node.id=id;d.appendChild(node);parent.appendChild(d);return d}
+function sel(list){var s=el("select");opt(s,list);return s}
+function addWin(modelId){
+ wins++;var n=wins;var w=el("div",{"class":"win","data-n":n});
+ var rm=el("button",{type:"button","class":"rm"},"Verwijderen");rm.addEventListener("click",function(){w.remove();render()});
+ w.appendChild(rm);w.appendChild(el("h3",null,"Raam "+n));
+ var r1=el("div",{"class":"row"});w.appendChild(r1);
+ var ms=el("select");MODELS.forEach(function(m){ms.appendChild(el("option",{value:m.id},m.n))});if(modelId)ms.value=modelId;
+ field(r1,"m"+n,"Model",ms).className="wide";field(r1,"r"+n,"Ruimte",sel(RUIMTES));
+ var r2=el("div",{"class":"row"});w.appendChild(r2);
+ var b=el("input",{type:"number",inputmode:"numeric",min:"0",max:"9999",step:"1",placeholder:"bijv. 1500"});
+ var h=el("input",{type:"number",inputmode:"numeric",min:"0",max:"9999",step:"1",placeholder:"bijv. 1800"});
+ field(r2,"b"+n,"Breedte van de dagmaat (mm)",b);field(r2,"h"+n,"Hoogte van de dagmaat (mm)",h);
+ w.appendChild(el("p",{"class":"small"},"Dagmaat is de maat van de raam- of kozijnopening. Een schatting is prima: wij komen altijd langs om definitief in te meten."));
+ var r3=el("div",{"class":"row"});w.appendChild(r3);
+ field(r3,"bd"+n,"Bediening",sel(["Weet ik niet, adviseer mij"]));
+ field(r3,"mz"+n,"Motorzijde (gezien van buiten)",sel(["Geen voorkeur","Rechts","Links"]));
+ field(r3,"mo"+n,"Montage",sel(["Weet ik niet, adviseer mij","In de dag (in de raamopening)","Op de dag (op de gevel)"]));
+ var r4=el("div",{"class":"row"});w.appendChild(r4);
+ var dk=field(r4,"k"+n,"Kleur kast en geleiders",sel(KLEUREN));dk.dataset.k="1";
+ var dl=field(r4,"l"+n,"Kleur lamellen",sel(["Zelfde als kast"].concat(KLEUREN.slice(0,10),["Zilver of geanodiseerd","Andere RAL-kleur (zie opmerkingen)"])));dl.dataset.k="lamel";
+ var dd=field(r4,"d"+n,"Doekopenheid",sel(["3%","1% (meest verduisterend)","5% (meeste doorzicht)","Weet ik niet, adviseer mij"]));dd.dataset.k="doek";
+ var dc=field(r4,"c"+n,"Doekkleur",sel(["Kies een kleur"]));dc.dataset.k="doekkleur";
+ $("wins").appendChild(w);
+ ms.addEventListener("change",function(){setModel(n)});$("d"+n).addEventListener("change",function(){setDoek(n);render()});setDoek(n);
+ setModel(n);
+}
+function modelOf(n){var v=$("m"+n).value;for(var i=0;i<MODELS.length;i++)if(MODELS[i].id===v)return MODELS[i];return MODELS[0]}
+function setDoek(n){
+ var d=$("d"+n).value,c=$("c"+n),cur=c.value,list;
+ if(/^1%/.test(d))list=DOEK1;else if(/^5%/.test(d))list=DOEK5;else if(/^3%/.test(d))list=DOEK3;else list=[];
+ c.textContent="";opt(c,["Kies een kleur"].concat(list,["Weet ik niet, adviseer mij"]));
+ if(list.indexOf(cur)>=0||cur==="Weet ik niet, adviseer mij")c.value=cur;
+}
+function setModel(n){
+ var m=modelOf(n),bd=$("bd"+n);
+ var ks=$("k"+n),kc=ks.value;ks.textContent="";opt(ks,m.t==="screen"?KLEUREN_ZIP:KLEUREN);if([].some.call(ks.options,function(o){return o.value===kc}))ks.value=kc;var cur=bd.value;bd.textContent="";
+ var list=m.solar?["Afstandsbediening (werkt op zonne-energie)"]:["Weet ik niet, adviseer mij","Schakelaar","Afstandsbediening"];
+ opt(bd,list);if(list.indexOf(cur)>=0)bd.value=cur;
+ var w=document.querySelector('.win[data-n="'+n+'"]');
+ w.querySelector('[data-k="lamel"]').className=m.t==="rolluik"?"":"hide";
+ w.querySelector('[data-k="doek"]').className=m.t==="screen"?"":"hide";
+ w.querySelector('[data-k="doekkleur"]').className=m.t==="screen"?"":"hide";
+ render();
+}
+function state(){
+ var items=[],warn=[];
+ [].forEach.call(document.querySelectorAll(".win"),function(w){
+  var n=w.getAttribute("data-n"),m=modelOf(n);
+  var b=parseInt($("b"+n).value,10),h=parseInt($("h"+n).value,10);
+  var it={n:n,m:m,ruimte:$("r"+n).value,b:b,h:h,bd:$("bd"+n).value,mz:$("mz"+n).value,mo:$("mo"+n).value,k:$("k"+n).value};
+  if(m.t==="rolluik")it.l=$("l"+n).value;
+  if(m.t==="screen"){it.d=$("d"+n).value;it.c=$("c"+n).value==="Kies een kleur"?"":$("c"+n).value}
+  it.ok=b>0&&h>0;
+  var nm="Raam "+n;
+  if(it.ok){
+   if(b<m.bmin||b>m.bmax)warn.push(nm+": de breedte valt buiten het standaardbereik van dit model ("+m.bmin+" tot "+m.bmax+" mm). Wij bekijken wat mogelijk is.");
+   if(h<m.hmin||h>m.hmax)warn.push(nm+": de hoogte valt buiten het standaardbereik van dit model ("+m.hmin+" tot "+m.hmax+" mm). Wij bekijken wat mogelijk is.");
+   if(b*h/1e6>m.m2)warn.push(nm+": de oppervlakte is groter dan "+m.m2+" m². Wij bekijken wat mogelijk is.");
+  }
+  items.push(it);
+ });
+ return {items:items,warn:warn};
+}
+function render(){
+ var st=state();window.__state=st;var s=$("sum");s.textContent="";
+ var cnt=0;
+ st.items.forEach(function(i){
+  var d=el("div",{"class":"it"});
+  d.appendChild(el("b",null,"Raam "+i.n+" · "+i.ruimte));
+  d.appendChild(el("span",null,i.m.n));
+  d.appendChild(el("span",null,i.ok?(i.b+" × "+i.h+" mm"):"Vul de maten in"));
+  d.appendChild(el("span",null,"Kleur: "+i.k+(i.l?" · lamellen: "+i.l:"")+(i.d?" · doek: "+i.d:"")));
+  d.appendChild(el("span",null,"Bediening: "+i.bd));
+  s.appendChild(d);if(i.ok)cnt++;
+ });
+ if(!st.items.length)s.appendChild(el("p",{"class":"small"},"Voeg een raam toe om te beginnen."));
+ var w=$("warn");w.textContent="";
+ if(st.warn.length){var d=el("div",{"class":"warn"},"Let op:");var ul=el("ul");st.warn.forEach(function(x){ul.appendChild(el("li",null,x))});d.appendChild(ul);w.appendChild(d)}
+}
+var lastSend=0;
+function msg(kind,text){var m=$("msg");m.textContent="";m.appendChild(el("div",{"class":kind},text))}
+function submit(ev){
+ ev.preventDefault();render();var st=window.__state;
+ var naam=clean($("naam").value,80),mail=clean($("email").value,120);
+ if(!naam){msg("errmsg","Vul je naam in.");$("naam").focus();return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)){msg("errmsg","Vul een geldig e-mailadres in.");$("email").focus();return}
+ if(!$("ok").checked){msg("errmsg","Zet een vinkje bij het akkoord voor het verwerken van je gegevens.");return}
+ var any=st.items.some(function(i){return i.ok});
+ if(!any){msg("errmsg","Vul de maten van minstens één raam in, zodat wij weten wat je wilt.");return}
+ if($("website").value){return}
+ if(Date.now()-lastSend<30000){msg("errmsg","Even geduld, je aanvraag is zojuist al verstuurd.");return}
+ var L=[];L.push("AANVRAAG ROLLUIKEN EN SCREENS (via de website)");L.push("");
+ L.push("Naam: "+naam);L.push("E-mail: "+mail);L.push("Telefoon: "+clean($("tel").value,30));
+ L.push("Adres: "+clean($("pc").value,8)+" "+clean($("hn").value,10));L.push("");
+ st.items.forEach(function(i){
+  L.push("RAAM "+i.n+" - "+i.ruimte);
+  L.push("Model: "+i.m.n);
+  L.push("Maten (dagmaat): "+(i.ok?i.b+" x "+i.h+" mm":"niet ingevuld"));
+  L.push("Bediening: "+i.bd+" | Motorzijde: "+i.mz+" | Montage: "+i.mo);
+  L.push("Kleur kast en geleiders: "+i.k+(i.l?" | Lamellen: "+i.l:"")+(i.d?" | Doekopenheid: "+i.d:"")+(i.c?" | Doekkleur: "+i.c+"":""));
+  L.push("");
+ });
+ L.push("Montage door Sombre: "+$("mont").value);
+ if(st.warn.length){L.push("");L.push("Let op (buiten standaard):");st.warn.forEach(function(x){L.push("* "+x)})}
+ L.push("");L.push("Opmerkingen: "+clean($("opm").value,800));
+ L.push("");L.push("Klant heeft toestemming gegeven voor contact over deze aanvraag.");
+ var payload={_subject:"Aanvraag rolluiken/screens: "+naam,naam:naam,email:mail,_replyto:mail,bericht:L.join("\n")};
+ var btn=$("send");btn.disabled=true;btn.textContent="Verzenden...";
+ fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload),referrerPolicy:"no-referrer",credentials:"omit"})
+ .then(function(r){if(!r.ok)throw new Error("status");lastSend=Date.now();msg("okmsg","Bedankt, "+naam+"! We hebben je aanvraag ontvangen en nemen zo snel mogelijk contact met je op.");btn.textContent="Verzonden";setTimeout(function(){btn.disabled=false;btn.textContent="Vraag vrijblijvend een offerte aan"},30000)})
+ .catch(function(){msg("errmsg","Het versturen is niet gelukt. Probeer het later opnieuw of neem contact met ons op via de website.");btn.disabled=false;btn.textContent="Vraag vrijblijvend een offerte aan"});
+}
+function init(){
+ var first=null;
+ try{var mp=(new URLSearchParams(location.search).get("model")||"").toLowerCase().replace(/[^a-z0-9]/g,"");
+  MODELS.forEach(function(m){var a=m.id,b=m.n.toLowerCase().replace(/\(.*$/,"").replace(/[^a-z0-9]/g,"");if(mp&&(mp===a||mp===b))first=m.id});
+  if(mp==="heroalzipscreensolar")first="zipsolar";if(mp==="heroalzipscreen")first="zip";if(mp==="lewensritsscreendoppio")first="doppio"}catch(e){}
+ addWin(first||"rs38solar");
+ $("addWin").addEventListener("click",function(){if(document.querySelectorAll(".win").length<12)addWin(null)});
+ $("cfg").addEventListener("input",render);$("cfg").addEventListener("change",render);
+ $("cfg").addEventListener("submit",submit);
+ render();
+}
+init();
+})();
+</script>
+</body>
+</html>
