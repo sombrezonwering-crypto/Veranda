@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-00PPafwGPUaCyU3ncRZBhy1HBp4S4tTWSBGV9TMK9p4='; style-src 'sha256-aaiLjhnVcvGca6l0pEP14AXEEeT/Yy1Z9ZOa4LHqRzA='; connect-src https://formspree.io https://script.google.com https://script.googleusercontent.com https://api.pdok.nl; img-src 'self' data:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Verandazonwering samenstellen | Sombre Zonwering</title>
+<meta name="description" content="Stel jouw Harol VZ080 verandazonwering samen: kies de plek, de maten, het doek en de bediening en vraag vrijblijvend een offerte aan.">
+<style>
+:root{--o:#ff8000;--od:#e06f00;--t:#1d2733;--g:#5b6672;--l:#eef1f4;--b:#d9dee4;--r:#c0392b;--ok:#1e8e3e}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--t);background:#f6f7f9;line-height:1.45}
+header{background:var(--o);color:#fff;padding:14px 18px}
+header .in{max-width:1000px;margin:auto;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+header b{font-size:20px}
+header a{color:#fff;font-size:14px}
+main{max-width:1000px;margin:auto;padding:18px;display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:900px){main{grid-template-columns:1.5fr 1fr;align-items:start}.side{position:sticky;top:14px}}
+.card{background:#fff;border:1px solid var(--b);border-radius:12px;padding:18px;margin-bottom:16px}
+h1{font-size:24px;margin:0 0 6px}
+h2{font-size:17px;margin:0 0 12px;color:var(--od)}
+p.lead{margin:0;color:var(--g)}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+input,select,textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--b);border-radius:8px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--o);border-color:var(--o)}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>div{flex:1;min-width:130px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;margin:8px 0}.chk input{width:auto;margin-top:3px}
+button{font:inherit;cursor:pointer;border-radius:8px;border:0;padding:11px 16px}
+.btn{background:var(--o);color:#fff;font-weight:700;width:100%}.btn:hover{background:var(--od)}.btn:disabled{background:#bbb;cursor:not-allowed}
+.btn2{background:var(--l);color:var(--t)}
+.rm{background:#fdecea;color:var(--r);padding:6px 10px;float:right}
+.win{border:1px solid var(--b);border-radius:10px;padding:14px;margin:12px 0;background:#fafbfc}
+.win h3{margin:0 0 4px;font-size:15px}.win .row{clear:both}
+.sum .it{padding:8px 0;border-bottom:1px solid var(--l);font-size:14px}
+.sum .it b{display:block}
+.sum .it span{color:var(--g);display:block}
+.small{font-size:12px;color:var(--g)}
+.warn{background:#fff4e5;border:1px solid #ffc98a;border-radius:8px;padding:10px;font-size:13px;margin-top:10px}
+.warn ul{margin:6px 0 0 18px;padding:0}
+.okmsg{background:#e8f6ec;border:1px solid #9dd5ac;border-radius:8px;padding:12px;margin-top:12px}
+.errmsg{background:#fdecea;border:1px solid #f1a9a0;border-radius:8px;padding:12px;margin-top:12px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.hide{display:none}.mt{margin-top:16px}.row>div.wide{flex:3 1 300px}
+footer{max-width:1000px;margin:auto;padding:6px 18px 30px;color:var(--g);font-size:12px}
+@media(max-width:600px){.win .row>div:has(select){flex-basis:100%}}
+</style>
+</head>
+<body>
+<header><div class="in"><b>Sombre Zonwering</b><a href="https://sombre-zonwering.nl/" rel="noopener">Terug naar de website</a></div></header>
+<main>
+<div>
+<div class="card">
+<h1>Stel jouw verandazonwering samen</h1>
+<p class="lead">Kies waar de Harol VZ080 moet komen, vul de maten in en geef je voorkeuren door. Je krijgt van ons een vrijblijvende offerte op maat. Daarvoor komen wij bij jou thuis meten.</p>
+</div>
+
+<form id="cfg" autocomplete="off" novalidate>
+<div id="wins"></div>
+<button type="button" class="btn btn2" id="addWin">+ Nog een dakvlak toevoegen</button>
+
+<div class="card mt">
+<h2>Montage</h2>
+<label for="mont">Wil je dat wij de zonwering monteren?</label>
+<select id="mont"><option>Ja, graag inclusief montage</option><option>Nee, alleen leveren</option><option>Weet ik nog niet</option></select>
+<label for="opm">Opmerkingen of wensen</label>
+<textarea id="opm" rows="3" maxlength="800" placeholder="Bijvoorbeeld: merk van je overkapping, soort glas, stopcontact in de buurt"></textarea>
+</div>
+
+<div class="card">
+<h2>Jouw gegevens</h2>
+<div class="row"><div><label for="naam">Naam *</label><input id="naam" maxlength="80" autocomplete="name"></div><div><label for="email">E-mail *</label><input id="email" type="email" maxlength="120" autocomplete="email"></div></div>
+<div class="row"><div><label for="tel">Telefoon</label><input id="tel" type="tel" maxlength="30" autocomplete="tel"></div><div><label for="pc">Postcode</label><input id="pc" maxlength="8" autocomplete="postal-code"></div><div><label for="hn">Huisnr.</label><input id="hn" maxlength="10"></div></div>
+<p class="small" id="adr" aria-live="polite"></p>
+<label class="chk"><input type="checkbox" id="ok"><span>Ik ga ermee akkoord dat Sombre Zonwering mijn gegevens gebruikt om contact met mij op te nemen over deze aanvraag.</span></label>
+<div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" tabindex="-1" autocomplete="off"></div>
+<button type="submit" class="btn" id="send">Vraag vrijblijvend een offerte aan</button>
+<div id="msg" aria-live="polite"></div>
+</div>
+</form>
+</div>
+
+<div class="side">
+<div class="card sum">
+<h2>Jouw samenstelling</h2>
+<div id="sum"></div>
+<div id="warn"></div>
+<p class="small" id="prijsuitleg"></p>
+</div>
+</div>
+</main>
+<footer>Sombre Zonwering, Markerkant 10-68, 1316 AJ Almere &middot; info@sombre-zonwering.nl</footer>
+<script>
+(function(){
+"use strict";
+var FORM_ENDPOINT="https://formspree.io/f/xkjbqeen";
+function $(i){return document.getElementById(i)}
+function el(t,a,x){var e=document.createElement(t);if(a)for(var k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e}
+function clean(v,n){return String(v||"").replace(/[\u0000-\u001f\u007f]/g," ").replace(/\s+/g," ").trim().slice(0,n)}
+var ADV="Weet ik niet, adviseer mij";
+/* VANAF-PRIJZEN: incl. btw, zonder montage. null = niet tonen. Voorbeeld: glas:1234 */
+var VANAF={glas:null,xl:null,solar:null,binnen:null};
+var DOEK_OP=["Soltis 92","Dickson Infinity",ADV],DOEK_ONDER=["Soltis 92",ADV];
+var BED=["Somfy motor met afstandsbediening (io)","Motor met schakelaar aan de wand",ADV];
+var MODELS=[
+{id:"glas",n:"Op het glas",i:"Houdt de zon tegen voordat het glas warm wordt.",bmin:850,bmax:3000,hmin:1000,hmax:4500,g:DOEK_OP,s:BED},
+{id:"xl",n:"Op het glas, extra breed (XL)",i:"Voor een dakvlak dat breder is dan 3 meter.",bmin:3001,bmax:4000,hmin:1000,hmax:4500,g:DOEK_OP,s:BED},
+{id:"solar",n:"Op het glas, op zonne-energie",i:"Geen stroomkabel nodig. Het zonnepaneel laadt de accu op.",bmin:850,bmax:2000,hmin:1000,hmax:2500,g:DOEK_OP,s:["Somfy zonne-energiemotor met afstandsbediening"]},
+{id:"binnen",n:"Onder het glas",i:"Hangt beschut onder het dak en is makkelijk bereikbaar.",bmin:850,bmax:3000,hmin:1000,hmax:4500,g:DOEK_ONDER,s:["Somfy motor met afstandsbediening (io)"]},
+{id:"advies",n:ADV,i:"Geen probleem: vul de maten in, dan kijken wij wat het beste past.",bmin:850,bmax:4000,hmin:1000,hmax:4500,g:DOEK_OP,s:["Met stroomaansluiting","Op zonne-energie",ADV]}];
+var KLEUR=["RAL 7016 (antraciet)","RAL 9005 (zwart)","RAL 9016 (verkeerswit)","RAL 9010 (gebroken wit)","RAL 9001 (crèmewit)","RAL 9006 (aluminium)","RAL 9007 (grijs aluminium)","DB703 (ijzergrijs)","RAL 7039 (kwartsgrijs)","RAL 8019 (grijsbruin)","Andere kleur (zie opmerkingen)",ADV];
+var DAK=["Glazen dak","Lichtstraat of dakraam","Serre","Polycarbonaat dak","Weet ik niet"];
+var RICHT=["Van boven naar beneden","Van beneden naar boven","Van links naar rechts of andersom",ADV];
+var vlakken=0;
+function euro(x){return "€ "+Math.round(x).toString().replace(/\B(?=(\d{3})+$)/g,".")}
+function heeftPrijs(){for(var k in VANAF)if(VANAF[k])return true;return false}
+function opt(s,list){list.forEach(function(x){s.appendChild(el("option",{value:x},x))})}
+function refill(s,list){var c=s.value;s.textContent="";opt(s,list);if(list.indexOf(c)>=0)s.value=c}
+function field(parent,id,label,node){var d=el("div");d.appendChild(el("label",{"for":id},label));node.id=id;d.appendChild(node);parent.appendChild(d);return d}
+function sel(list){var s=el("select");opt(s,list);return s}
+function byId(v){for(var i=0;i<MODELS.length;i++)if(MODELS[i].id===v)return MODELS[i];return MODELS[MODELS.length-1]}
+function addVlak(modelId){
+ vlakken++;var n=vlakken;var w=el("div",{"class":"win","data-n":n});
+ var rm=el("button",{type:"button","class":"rm"},"Verwijderen");rm.addEventListener("click",function(){w.remove();render()});
+ w.appendChild(rm);w.appendChild(el("h3",null,"Dakvlak "+n));
+ var r1=el("div",{"class":"row"});w.appendChild(r1);
+ var ms=el("select");MODELS.forEach(function(m){ms.appendChild(el("option",{value:m.id},m.n))});
+ field(r1,"m"+n,"Waar komt de zonwering?",ms);field(r1,"o"+n,"Soort dak",sel(DAK));
+ w.appendChild(el("p",{"class":"small",id:"i"+n}));
+ var r2=el("div",{"class":"row"});w.appendChild(r2);
+ field(r2,"b"+n,"Breedte (mm)",el("input",{type:"number",inputmode:"numeric",min:"0",max:"19999",step:"1",placeholder:"bijv. 3000"}));
+ field(r2,"h"+n,"Uitval, van muur naar goot (mm)",el("input",{type:"number",inputmode:"numeric",min:"0",max:"19999",step:"1",placeholder:"bijv. 2500"}));
+ w.appendChild(el("p",{"class":"small"},"Een schatting is prima: wij komen altijd langs om precies in te meten. Let op: 1 meter is 1000 mm."));
+ var r3=el("div",{"class":"row"});w.appendChild(r3);
+ field(r3,"s"+n,"Bediening",el("select"));field(r3,"g"+n,"Doek",el("select"));
+ var r4=el("div",{"class":"row"});w.appendChild(r4);
+ field(r4,"k"+n,"Kleur van kast en geleiders",sel(KLEUR));field(r4,"r"+n,"Hoe loopt het doek?",sel(RICHT));
+ $("wins").appendChild(w);
+ if(modelId)ms.value=modelId;
+ ms.addEventListener("change",function(){setModel(n)});
+ setModel(n);
+}
+function setModel(n){
+ var m=byId($("m"+n).value);
+ $("i"+n).textContent=m.i+" Breedte "+m.bmin+" tot "+m.bmax+" mm, uitval "+m.hmin+" tot "+m.hmax+" mm."+(VANAF[m.id]?" Vanaf "+euro(VANAF[m.id])+" incl. btw.":"");
+ refill($("g"+n),m.g);refill($("s"+n),m.s);
+ render();
+}
+function state(){
+ var items=[],warn=[];
+ [].forEach.call(document.querySelectorAll(".win"),function(w){
+  var n=w.getAttribute("data-n"),m=byId($("m"+n).value),b=parseInt($("b"+n).value,10),h=parseInt($("h"+n).value,10);
+  var it={n:n,m:m,b:b,h:h,o:$("o"+n).value,s:$("s"+n).value,g:$("g"+n).value,k:$("k"+n).value,r:$("r"+n).value};
+  it.ok=b>0&&h>0;
+  var nm="Dakvlak "+n;
+  if(it.ok){
+   if(b<100||h<100)warn.push(nm+": de maat lijkt erg klein. Vul de maat in millimeters in, dus 1 meter is 1000.");
+   else{
+    if(m.id==="glas"&&b>3000&&b<=4000)warn.push(nm+": breder dan 3 meter kan met de XL-uitvoering.");
+    else if(m.id==="xl"&&b<3001&&b>=850)warn.push(nm+": tot 3 meter breed is de gewone uitvoering genoeg.");
+    else if(b>m.bmax)warn.push(nm+": dit is breder dan één doek ("+m.bmax+" mm). Vaak lossen we dat op met meerdere doeken naast elkaar.");
+    else if(b<m.bmin)warn.push(nm+": dit is smaller dan standaard ("+m.bmin+" mm). Wij bekijken wat mogelijk is.");
+    if(h<m.hmin||h>m.hmax)warn.push(nm+": de uitval valt buiten de standaardmaat ("+m.hmin+" tot "+m.hmax+" mm). Wij bekijken wat mogelijk is.");
+   }
+  }
+  items.push(it);
+ });
+ return {items:items,warn:warn};
+}
+function render(){
+ var st=state();window.__state=st;var s=$("sum");s.textContent="";
+ st.items.forEach(function(i){
+  var d=el("div",{"class":"it"});
+  d.appendChild(el("b",null,"Dakvlak "+i.n+" · "+(i.m.id==="advies"?"graag advies":i.m.n)));
+  d.appendChild(el("span",null,i.ok?(i.b+" × "+i.h+" mm"):"Vul de maten in"));
+  d.appendChild(el("span",null,"Bediening: "+i.s));
+  d.appendChild(el("span",null,"Doek: "+i.g));
+  d.appendChild(el("span",null,"Kleur: "+i.k));
+  if(VANAF[i.m.id])d.appendChild(el("span",null,"Vanaf "+euro(VANAF[i.m.id])+" incl. btw"));
+  s.appendChild(d);
+ });
+ if(!st.items.length)s.appendChild(el("p",{"class":"small"},"Voeg een dakvlak toe om te beginnen."));
+ var w=$("warn");w.textContent="";
+ if(st.warn.length){var d=el("div",{"class":"warn"},"Let op:");var ul=el("ul");st.warn.forEach(function(x){ul.appendChild(el("li",null,x))});d.appendChild(ul);w.appendChild(d)}
+}
+/* ---- adres opzoeken bij postcode en huisnummer (PDOK, Kadaster) ---- */
+var ADR={key:"",st:"",tekst:"",plaats:"",p:null},adrTimer=null,adrWacht=false;
+function adrPc(){return clean($("pc").value,8).replace(/\s/g,"").toUpperCase()}
+function adrKey(){var p=adrPc(),h=clean($("hn").value,10);return /^[1-9]\d{3}[A-Z]{2}$/.test(p)&&/\d/.test(h)?p+"|"+h:""}
+function adrToon(){var m=$("adr");if(!m)return;m.textContent=ADR.st==="ok"?"Adres: "+ADR.tekst:(ADR.st==="deels"?"We vinden dit huisnummer niet bij deze postcode. Klopt het? Je kunt de aanvraag wel gewoon versturen.":(ADR.st==="niet"?"We vinden deze postcode niet. Klopt die?":""))}
+function adrNorm(x){return String(x||"").toLowerCase().replace(/[^a-z0-9]/g,"")}
+function zoekAdres(){
+ var k=adrKey();
+ if(!k){ADR={key:"",st:"",tekst:"",plaats:"",p:null};adrToon();return Promise.resolve()}
+ if(ADR.key===k&&ADR.st!=="fout")return ADR.p||Promise.resolve();
+ var a={key:k,st:"bezig",tekst:"",plaats:"",p:null};ADR=a;adrToon();
+ var pc=k.split("|")[0],hn=k.split("|")[1],mooi=pc.slice(0,4)+" "+pc.slice(4);
+ var haal=fetch("https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?fq=type:adres&fq=postcode:"+pc+"&rows=100&fl=straatnaam,woonplaatsnaam,huis_nlt&q="+encodeURIComponent(pc+" "+hn),{referrerPolicy:"no-referrer",credentials:"omit"}).then(function(r){if(!r.ok)throw new Error("status");return r.json()}).then(function(j){
+  var d=(j.response&&j.response.docs)||[],n=adrNorm(hn),g=null,i;
+  if(!d.length){a.st="niet";return}
+  for(i=0;i<d.length&&!g;i++)if(adrNorm(d[i].huis_nlt)===n)g=d[i];
+  for(i=0;i<d.length&&!g;i++){var vol=adrNorm(d[i].straatnaam+d[i].huis_nlt);if(/\d\D+\d/.test(hn)&&vol.slice(-n.length)===n)g=d[i]}
+  a.plaats=d[0].woonplaatsnaam||"";
+  if(g){a.st="ok";a.plaats=g.woonplaatsnaam||"";a.tekst=g.straatnaam+" "+g.huis_nlt+", "+mooi+" "+a.plaats}
+  else{a.st="deels";a.tekst=d[0].straatnaam+" "+hn+", "+mooi+" "+a.plaats}
+ });
+ var tijd=new Promise(function(o,x){setTimeout(function(){x(new Error("tijd"))},4000)});
+ a.p=Promise.race([haal,tijd]).catch(function(){if(a.st==="bezig")a.st="fout"}).then(function(){a.p=null;if(ADR===a)adrToon()});
+ return a.p;
+}
+function adrRegels(){
+ var pc=clean($("pc").value,8),hn=clean($("hn").value,10),L=[];
+ if(!pc&&!hn)return ["Adres: niet ingevuld"];
+ if(ADR.st==="ok"){L.push("Adres: "+ADR.tekst)}
+ else if(ADR.st==="deels"){L.push("Adres: "+ADR.tekst+"  (LET OP: huisnummer niet gevonden bij deze postcode, even navragen)")}
+ else L.push("Adres: postcode "+(pc||"-")+", huisnummer "+(hn||"-")+(ADR.st==="niet"?"  (LET OP: postcode niet gevonden, even navragen)":"  (straat kon niet worden opgezocht)"));
+ if(ADR.st==="ok"||ADR.st==="deels")L.push("Kaart: https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(ADR.tekst));
+ return L;
+}
+function adrStart(){["pc","hn"].forEach(function(i){$(i).addEventListener("input",function(){clearTimeout(adrTimer);adrTimer=setTimeout(zoekAdres,500)});$(i).addEventListener("change",zoekAdres)});if(adrKey())zoekAdres()}
+var lastSend=0;
+function msg(kind,text){var m=$("msg");m.textContent="";m.appendChild(el("div",{"class":kind},text))}
+function submit(ev){
+ ev.preventDefault();render();var st=window.__state;
+ var naam=clean($("naam").value,80),mail=clean($("email").value,120);
+ if(!st.items.some(function(i){return i.ok})){msg("errmsg","Vul de maten van minstens één dakvlak in, zodat wij weten wat je wilt.");return}
+ if(!naam){msg("errmsg","Vul je naam in.");$("naam").focus();return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)){msg("errmsg","Vul een geldig e-mailadres in.");$("email").focus();return}
+ if(!$("ok").checked){msg("errmsg","Zet een vinkje bij het akkoord voor het verwerken van je gegevens.");return}
+ if($("website").value){return}
+ if(Date.now()-lastSend<30000){msg("errmsg","Even geduld, je aanvraag is zojuist al verstuurd.");return}
+ if(adrKey()&&ADR.key!==adrKey()||ADR.st==="bezig"||ADR.st==="fout"&&!ev.adr){if(adrWacht)return;adrWacht=true;$("send").disabled=true;zoekAdres().then(function(){adrWacht=false;$("send").disabled=false;submit({preventDefault:function(){},adr:1})});return}
+ var L=[];L.push("AANVRAAG VERANDAZONWERING HAROL VZ080 (via de website)");L.push("");
+ L.push("Naam: "+naam);L.push("E-mail: "+mail);L.push("Telefoon: "+clean($("tel").value,30));
+ adrRegels().forEach(function(x){L.push(x)});L.push("");
+ st.items.forEach(function(i){
+  L.push("DAKVLAK "+i.n);
+  L.push("Uitvoering: "+i.m.n);
+  L.push("Maten (breedte x uitval): "+(i.ok?i.b+" x "+i.h+" mm":"niet ingevuld"));
+  L.push("Overkapping: "+i.o);
+  L.push("Bediening: "+i.s);
+  L.push("Doek: "+i.g);
+  L.push("Kleur kast en geleiders: "+i.k);
+  L.push("Doek loopt: "+i.r);
+  L.push("");
+ });
+ L.push("Montage door Sombre: "+$("mont").value);
+ if(st.warn.length){L.push("");L.push("Let op (buiten standaard):");st.warn.forEach(function(x){L.push("* "+x)})}
+ L.push("");L.push("Opmerkingen: "+clean($("opm").value,800));
+ L.push("");L.push("Klant heeft toestemming gegeven voor contact over deze aanvraag.");
+ var payload={_subject:"Aanvraag verandazonwering: "+naam,naam:naam,email:mail,_replyto:mail,bericht:L.join("\n")};
+ var btn=$("send");btn.disabled=true;btn.textContent="Verzenden...";
+ var viaFS=function(){return fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload),referrerPolicy:"no-referrer",credentials:"omit"}).then(function(r){if(!r.ok)throw new Error("status")})};
+ fetch("https://script.google.com/macros/s/AKfycbx59_bR9w3nnEdd-Ur895DXCUCajKqtTvl11EC9UcW7x0IA9QFhhnfrBZelp-NcK70/exec",{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({bron:"portaal",token:"_Y_GnXNgiIFNZEVgIKNFHlBvO4t0Uh0o",velden:{soort:"verandazonwering",plaats:ADR.plaats,naam:naam,email:mail,bericht:L.join("\n"),website:""}}),redirect:"follow",referrerPolicy:"no-referrer",credentials:"omit"})
+ .then(function(r){return r.json()}).then(function(j){if(!j||!j.ok)throw new Error("gs")}).catch(function(){return viaFS()})
+ .then(function(){lastSend=Date.now();msg("okmsg","Bedankt, "+naam+"! We hebben je aanvraag ontvangen en nemen zo snel mogelijk contact met je op.");btn.textContent="Verzonden";setTimeout(function(){btn.disabled=false;btn.textContent="Vraag vrijblijvend een offerte aan"},30000)})
+ .catch(function(){msg("errmsg","Het versturen is niet gelukt. Probeer het later opnieuw of bel ons op 06 48698571.");btn.disabled=false;btn.textContent="Vraag vrijblijvend een offerte aan"});
+}
+function init(){
+ var first=null;
+ try{var mp=(new URLSearchParams(location.search).get("model")||"").toLowerCase().replace(/[^a-z0-9]/g,"");
+  MODELS.forEach(function(m){if(mp===m.id)first=m.id})}catch(e){}
+ $("prijsuitleg").textContent=heeftPrijs()?"De vanaf-prijzen zijn inclusief btw en gelden voor de kleinste maat, zonder montage. Je krijgt altijd een offerte op maat, nadat wij alles hebben ingemeten.":"Er staat bewust geen prijs bij. Na je aanvraag nemen wij contact op, meten wij alles zorgvuldig in en ontvang je een offerte op maat.";
+ addVlak(first);
+ $("addWin").addEventListener("click",function(){if(document.querySelectorAll(".win").length<8)addVlak(null)});
+ $("cfg").addEventListener("input",render);$("cfg").addEventListener("change",render);
+ $("cfg").addEventListener("submit",submit);
+ render();
+}
+init();adrStart();
+})();
+</script>
+</body>
+</html>
+
